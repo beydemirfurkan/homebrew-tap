@@ -1,25 +1,25 @@
 class Y2q < Formula
   desc "Post-quantum readiness scanner for TLS and SSH endpoints, server configuration, keys and source code"
   homepage "https://github.com/beydemirfurkan/y2q"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/beydemirfurkan/y2q/releases/download/v0.1.0/y2q-aarch64-apple-darwin.tar.xz"
-      sha256 "ba95ffc5086a3b06ff6908d86ffdb9171b03f0ce83dfc1b1a713221bcaf4fb63"
+      url "https://github.com/beydemirfurkan/y2q/releases/download/v0.1.1/y2q-aarch64-apple-darwin.tar.xz"
+      sha256 "b14b8104224f2c047425bad2e8078694e904edcb8b0cfd8227b18eb52d09187d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/beydemirfurkan/y2q/releases/download/v0.1.0/y2q-x86_64-apple-darwin.tar.xz"
-      sha256 "eb31c653432417a6d989ba9b972f99a03ee99df27acb9671cd20b69edf428a06"
+      url "https://github.com/beydemirfurkan/y2q/releases/download/v0.1.1/y2q-x86_64-apple-darwin.tar.xz"
+      sha256 "61563d03ad1a100a6cd8c2ba27eaaa707ace81be7db9cf9d50c9cbde1edd93b8"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/beydemirfurkan/y2q/releases/download/v0.1.0/y2q-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "09bc69248f98793658c65d34d635ecdb0c876305832513f212c2178810405c15"
+      url "https://github.com/beydemirfurkan/y2q/releases/download/v0.1.1/y2q-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "24cd3f378c0d6bdf3ffe93bb68160419bf3911542d443985c93e8f25c9aca296"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/beydemirfurkan/y2q/releases/download/v0.1.0/y2q-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0076143c2c7a43e2097ce961d86f88a47206720962ee29015993ce041911252b"
+      url "https://github.com/beydemirfurkan/y2q/releases/download/v0.1.1/y2q-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "01f37b7bee88295a0af9d076711159ad8ea992606fa5640e761b5387ba79c13c"
     end
   end
   license "Apache-2.0"
